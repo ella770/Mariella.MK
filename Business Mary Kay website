@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mariella Underwood - Mary Kay Skincare</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffe6f2; /* soft pink */
+      margin: 0;
+      padding: 0;
+      color: #000;
+    }
+
+    header {
+      background-color: #ffb3d9; 
+      padding: 20px;
+      text-align: center;
+      color: black;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav {
+      background-color: white;
+      text-align: center;
+      padding: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #ff4da6;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .about-box, .product-box, .contact-box {
+      background-color: white;
+      border: 2px solid #ff4da6;
+      border-radius: 10px;
+      padding: 25px;
+      max-width: 700px;
+      margin: auto;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #ff4da6;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+
+    .button:hover {
+      background-color: #e60073;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    Mariella Underwood • Mary Kay Skincare
+  </header>
+
+  <nav>
+    <a href="#about">About Me</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="section">
+    <div class="about-box">
+      <h2>Hi, I'm Mariella!</h2>
+      <p>
+        Welcome to my Mary Kay skincare page! I'm passionate about beauty, 
+        self-care, and helping people find products that make them feel confident 
+        and glowing. As a Mary Kay consultant, I help customers discover 
+        personalized skincare and makeup that fits their needs.
+      </p>
+      <p>
+        I started this business because I love connecting with people and helping 
+        them build a routine that makes them feel beautiful from the inside out.
+      </p>
+    </div>
+  </section>
+
+  <section id="products" class="section">
+    <div class="product-box">
+      <h2>My Favorite Products</h2>
+      <p>Here are some Mary Kay items I love sharing with customers:</p>
+      <ul style="text-align:left; max-width:400px; margin:auto;">
+        <li>💗 TimeWise® Skincare Set</li>
+        <li>💗 Oil-Free Eye Makeup Remover</li>
+        <li>💗 Hydrogel Eye Patches</li>
+        <li>💗 Satin Lips® Shea Sugar Scrub</li>
+        <li>💗 24-Hour Hydrating Gel</li>
+      </ul>
+      <a class="button" href="https://www.marykay.com" target="_blank">Shop Mary Kay</a>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="contact-box">
+      <h2>Contact Me</h2>
+      <p>If you want skincare advice, product recommendations, or to place an order, reach out anytime!</p>
+      <p><strong>Email:</strong> mariella.underwood@gmail.com</p>
+      <p><strong>Instagram:</strong> @mk.by.ella</p>
+      <p><strong>Phone:</strong> (650) 441-8784</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Mariella Underwood • Mary Kay Skincare
+  </footer>
+
+</body>
+</html>
